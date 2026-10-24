@@ -22,11 +22,13 @@ local opts = {
 }
 
 local function config()
-    require('nvim-treesitter.configs').setup(opts)
+    require("nvim-treesitter").install(languages)
+    -- require('nvim-treesitter.configs').setup(opts)
 end
 
 return {
     'nvim-treesitter/nvim-treesitter',
+    branch = "main",
     config = config,
     build = ':TSUpdate',
 }
