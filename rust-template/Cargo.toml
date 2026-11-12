@@ -8,7 +8,7 @@ name = "template"
 description = "maximally deranged lint settings"
 version = "0.1.0"
 edition = "2024"
-rust-version = "1.99.0"
+rust-version = "1.100.0"
 publish = false
 
 [dependencies]
@@ -213,3 +213,11 @@ zero_sized_map_values = "deny"
 
 [lints.rustdoc]
 broken_intra_doc_links = "deny"
+
+[lints.cargo]
+manual_readme = "warn"
+non_kebab_case_bins = "warn"
+non_kebab_case_features = "warn"
+non_kebab_case_packages = "warn"
+# non_snake_case_features = "warn"
+# non_snake_case_pacakges = "warn"

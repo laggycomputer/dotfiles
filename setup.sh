@@ -3,3 +3,5 @@ echo "source \${DOTFILES_DIR}/shell_startup.sh" >> ~/.bashrc
 ln -s ${PWD}/.omp.json ~/.omp.json
 mkdir -p ~/.config/gdb
 ln -s ${PWD}/gdbinit ~/.config/gdb/gdbinit
+mkdir -p ~/.cargo
+ln -s ${PWD}/cargo-config.toml ~/.cargo/config.toml
