@@ -4,6 +4,8 @@ alias sl="sl -e"
 
 RUSTFLAGS="-C target-cpu=native"
 
+. "$HOME/.cargo/env"
+
 eval "$(zoxide init bash)"
 eval "$(oh-my-posh init bash --config ~/.omp.json)"
 export EDITOR=nvim
