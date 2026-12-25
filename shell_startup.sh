@@ -3,6 +3,7 @@ alias up="cd ../"
 alias sl="sl -e"
 
 RUSTFLAGS="-C target-cpu=native"
+export CARGO_TARGET_DIR="$HOME/.cargo-target"
 
 . "$HOME/.cargo/env"
 
