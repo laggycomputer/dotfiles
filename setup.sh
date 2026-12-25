@@ -5,3 +5,5 @@ mkdir -p ~/.config/gdb
 ln -s ${PWD}/gdbinit ~/.config/gdb/gdbinit
 mkdir -p ~/.cargo
 ln -s ${PWD}/cargo-config.toml ~/.cargo/config.toml
+mkdir -v ~/.config/alacritty
+ln -s ${PWD}/alacritty/alacritty.toml ~/.config/alacritty/alacritty.toml
