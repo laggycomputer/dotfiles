@@ -3,6 +3,7 @@ allow-expect-in-tests = true
 allow-renamed-params-for = [".."]
 allow-unwrap-in-tests = true
 allowed-duplicate-crates = []
+check-inconsistent-struct-field-initializers = true
 disallowed-fields = []
 disallowed-macros = []
 disallowed-methods = []
